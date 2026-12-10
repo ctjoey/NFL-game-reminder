@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2026,
-  "generatedAt": "2026-12-10T08:46:10.433Z",
+  "generatedAt": "2026-12-10T16:25:28.948Z",
   "weeks": {
     "1": {
       "source": "observed off-air, Hartford-New Haven DMA, 2026-09-13",
@@ -9955,11 +9955,11 @@
     },
     "14": {
       "source": "506sports week 14, sampled automatically",
-      "publishedAt": "2026-12-10T08:46:10.433Z",
+      "publishedAt": "2026-12-10T16:25:28.947Z",
       "maps": [
         "2026/14-CBS.png",
         "2026/14-FOX-E.png",
-        "2026/14-FOX-L.png"
+        "2026/14-FOX-L-V2.png"
       ],
       "markets": {
         "albany": {
@@ -10277,7 +10277,7 @@
             "SUN_LATE": "none"
           },
           "FOX": {
-            "SUN_LATE": "2026-W14-LAR-SF"
+            "SUN_LATE": "2026-W14-NYG-SEA"
           }
         },
         "hartford": {
@@ -10496,7 +10496,8 @@
             "SUN_LATE": "none"
           },
           "FOX": {
-            "SUN_EARLY": "2026-W14-KC-CIN"
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
           }
         },
         "oklahomacity": {
@@ -10576,7 +10577,7 @@
           },
           "FOX": {
             "SUN_EARLY": "2026-W14-KC-CIN",
-            "SUN_LATE": "2026-W14-LAR-SF"
+            "SUN_LATE": "2026-W14-NYG-SEA"
           }
         },
         "providence": {
@@ -10616,7 +10617,7 @@
           },
           "FOX": {
             "SUN_EARLY": "2026-W14-KC-CIN",
-            "SUN_LATE": "2026-W14-LAR-SF"
+            "SUN_LATE": "2026-W14-NYG-SEA"
           }
         },
         "roanoke": {
@@ -10858,7 +10859,8 @@
         },
         "philadelphia": {
           "FOX": {
-            "SUN_EARLY": "2026-W14-IND-PHI"
+            "SUN_EARLY": "2026-W14-IND-PHI",
+            "SUN_LATE": "2026-W14-NYG-SEA"
           }
         },
         "tampa": {
