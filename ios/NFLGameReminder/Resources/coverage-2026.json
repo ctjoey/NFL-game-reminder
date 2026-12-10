@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2026,
-  "generatedAt": "2026-12-03T20:28:59.526Z",
+  "generatedAt": "2026-12-10T08:46:10.433Z",
   "weeks": {
     "1": {
       "source": "observed off-air, Hartford-New Haven DMA, 2026-09-13",
@@ -9949,6 +9949,922 @@
           "FOX": {
             "SUN_EARLY": "2026-W13-SF-NYG",
             "SUN_LATE": "none"
+          }
+        }
+      }
+    },
+    "14": {
+      "source": "506sports week 14, sampled automatically",
+      "publishedAt": "2026-12-10T08:46:10.433Z",
+      "maps": [
+        "2026/14-CBS.png",
+        "2026/14-FOX-E.png",
+        "2026/14-FOX-L.png"
+      ],
+      "markets": {
+        "albany": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "albuquerque": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "atlanta": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "austin": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "bakersfield": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "baltimore": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TB-BAL",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "batonrouge": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "birmingham": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "boise": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "boston": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "burlington": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "charlestonsc": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "charlestonwv": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "charlotte": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "chattanooga": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "chicago": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "cincinnati": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "cleveland": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "coloradosprings": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "columbus": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "dallas": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "denver": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "desmoines": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "detroit": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "elpaso": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "fortmyers": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TB-BAL",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "fresno": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "grandrapids": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "greenbay": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "greensboro": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "greenvillesc": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "harrisburg": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "hartford": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "houston": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "indianapolis": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-IND-PHI",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "jacksonville": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "kansascity": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "knoxville": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "lasvegas": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "lexington": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "littlerock": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "losangeles": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "louisville": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "madison": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "memphis": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "miami": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "milwaukee": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "minneapolis": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "mobile": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "myrtlebeach": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "nashville": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "neworleans": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "newyork": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "norfolk": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN"
+          }
+        },
+        "oklahomacity": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "omaha": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "orlando": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "palmsprings": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "phoenix": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "pittsburgh": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "portland": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "portlandme": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "providence": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "raleigh": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "reno": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "richmond": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "roanoke": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "rochesterny": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "sacramento": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "saltlake": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "sanantonio": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "sandiego": {
+          "CBS": {
+            "SUN_LATE": "2026-W14-LAC-LV",
+            "SUN_EARLY": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "sanfrancisco": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "savannah": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "scranton": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-IND-PHI",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "seattle": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "shreveport": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-NO-CAR",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "spokane": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "springfieldmo": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "stlouis": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "syracuse": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "toledo": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "tucson": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "tulsa": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "washington": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-HOU-WAS",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TB-BAL",
+            "SUN_LATE": "2026-W14-NYG-SEA"
+          }
+        },
+        "westpalm": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-CHI-MIA",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN"
+          }
+        },
+        "wichita": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-DEN-NYJ",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "youngstown": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "birmingham2": {
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "buffalo": {
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "dayton": {
+          "FOX": {
+            "SUN_EARLY": "2026-W14-KC-CIN",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
+        "philadelphia": {
+          "FOX": {
+            "SUN_EARLY": "2026-W14-IND-PHI"
+          }
+        },
+        "tampa": {
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TB-BAL",
+            "SUN_LATE": "2026-W14-LAR-SF"
           }
         }
       }
