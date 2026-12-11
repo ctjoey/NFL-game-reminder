@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2026,
-  "generatedAt": "2026-12-10T16:25:28.948Z",
+  "generatedAt": "2026-12-11T04:12:02.956Z",
   "weeks": {
     "1": {
       "source": "observed off-air, Hartford-New Haven DMA, 2026-09-13",
@@ -9955,9 +9955,9 @@
     },
     "14": {
       "source": "506sports week 14, sampled automatically",
-      "publishedAt": "2026-12-10T16:25:28.947Z",
+      "publishedAt": "2026-12-11T04:12:02.956Z",
       "maps": [
-        "2026/14-CBS.png",
+        "2026/14-CBS-V3.png",
         "2026/14-FOX-E.png",
         "2026/14-FOX-L-V2.png"
       ],
@@ -10042,6 +10042,16 @@
             "SUN_LATE": "2026-W14-LAR-SF"
           }
         },
+        "birmingham2": {
+          "CBS": {
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
+          },
+          "FOX": {
+            "SUN_EARLY": "2026-W14-TEN-DET",
+            "SUN_LATE": "2026-W14-LAR-SF"
+          }
+        },
         "boise": {
           "CBS": {
             "SUN_EARLY": "2026-W14-DEN-NYJ",
@@ -10104,8 +10114,8 @@
         },
         "chattanooga": {
           "CBS": {
-            "SUN_LATE": "2026-W14-LAC-LV",
-            "SUN_EARLY": "none"
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
           },
           "FOX": {
             "SUN_EARLY": "2026-W14-TEN-DET",
@@ -10462,8 +10472,8 @@
         },
         "nashville": {
           "CBS": {
-            "SUN_LATE": "2026-W14-LAC-LV",
-            "SUN_EARLY": "none"
+            "SUN_EARLY": "2026-W14-ATL-CLE",
+            "SUN_LATE": "none"
           },
           "FOX": {
             "SUN_EARLY": "2026-W14-TEN-DET",
@@ -10836,12 +10846,6 @@
           },
           "FOX": {
             "SUN_EARLY": "2026-W14-KC-CIN",
-            "SUN_LATE": "2026-W14-LAR-SF"
-          }
-        },
-        "birmingham2": {
-          "FOX": {
-            "SUN_EARLY": "2026-W14-TEN-DET",
             "SUN_LATE": "2026-W14-LAR-SF"
           }
         },
