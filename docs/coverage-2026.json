@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2026,
-  "generatedAt": "2026-12-31T00:56:29.564Z",
+  "generatedAt": "2026-12-31T04:48:15.400Z",
   "weeks": {
     "1": {
       "source": "observed off-air, Hartford-New Haven DMA, 2026-09-13",
@@ -11809,9 +11809,9 @@
     },
     "17": {
       "source": "506sports week 17, sampled automatically",
-      "publishedAt": "2026-12-31T00:56:29.564Z",
+      "publishedAt": "2026-12-31T04:48:15.400Z",
       "maps": [
-        "2026/17-CBS.png",
+        "2026/17-CBS-V2.png",
         "2026/17-FOX-E.png",
         "2026/17-FOX-L.png"
       ],
