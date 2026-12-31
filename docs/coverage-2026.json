@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2026,
-  "generatedAt": "2026-12-31T04:48:15.400Z",
+  "generatedAt": "2026-12-31T18:28:11.354Z",
   "weeks": {
     "1": {
       "source": "observed off-air, Hartford-New Haven DMA, 2026-09-13",
@@ -11809,10 +11809,10 @@
     },
     "17": {
       "source": "506sports week 17, sampled automatically",
-      "publishedAt": "2026-12-31T04:48:15.400Z",
+      "publishedAt": "2026-12-31T18:28:11.353Z",
       "maps": [
-        "2026/17-CBS-V2.png",
-        "2026/17-FOX-E.png",
+        "2026/17-CBS-V3.png",
+        "2026/17-FOX-E-V2.png",
         "2026/17-FOX-L.png"
       ],
       "markets": {
@@ -12125,7 +12125,7 @@
         },
         "greenbay": {
           "CBS": {
-            "SUN_EARLY": "2026-W17-MIN-NYJ",
+            "SUN_EARLY": "2026-W17-SEA-CAR",
             "SUN_LATE": "none"
           },
           "FOX": {
